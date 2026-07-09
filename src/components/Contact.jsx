@@ -5,17 +5,17 @@ const Contact = () => {
     {
       icon: <FaEnvelope />,
       title: "Email",
-      text: "yourmail@example.com",
+      text: "potnururavi12345@gmail.com",
     },
     {
       icon: <FaPhoneAlt />,
       title: "Phone",
-      text: "+91 98765 43210",
+      text: "+91 6304984755",
     },
     {
       icon: <FaMapMarkerAlt />,
       title: "Location",
-      text: "Chennai, India",
+      text: "Hyderabad, India",
     },
   ];
 
